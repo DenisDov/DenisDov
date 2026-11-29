@@ -1,6 +1,6 @@
 # Denys Dovzhenko
 
-**Full-Stack Engineer - `React Native` · `TypeScript` · `Go`**
+**Full-Stack Engineer - `React/Native` · `TypeScript` · `Go`**
 
 10+ years building and shipping production web/mobile apps end-to-end — from idea
 to release. I design scalable web/mobile architectures, integrate
