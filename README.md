@@ -1,13 +1,10 @@
 # Denys Dovzhenko
 
-**Full-Stack Engineer — `React Native` · `TypeScript` · `Go`**
+**Full-Stack Engineer - `React Native` · `TypeScript` · `Go`**
 
 10+ years building and shipping production web/mobile apps end-to-end — from idea
 to release. I design scalable web/mobile architectures, integrate
 backend services, and stabilize systems others have built.
-
-I like owning the complete system: the web/mobile experience, the API behind it,
-and — lately — the hardware it talks to.
 
 ## What I do
 
@@ -18,13 +15,10 @@ and — lately — the hardware it talks to.
 - Build `Go` backend services with `PostgreSQL` and `Docker`
 - Mentor engineers and improve developer experience across teams
 
-**Currently:** exploring embedded development — `ESP32`, `BLE` communication,
-and sensor-based IoT projects.
-
-**Open to: Full-Stack, Go backend, or React Native roles** — remote.
+**Open to: Full-Stack, Go backend, or React/Native roles** — remote.
 
 ## Stack
 
-`React Native` · `Expo` · `TypeScript` · `Go` · `PostgreSQL` · `Redis` · `Docker` · `GraphQL` · `ESP32`
+`React Native` · `Expo` · `TypeScript` · `Go` · `PostgreSQL` · `Redis` · `Docker` · `Kubernetes`
 
-[![My Skills](https://i.icoziv.workers.dev/icons?i=reactnative,expo,typescript,go,postgresql,redis,graphql,docker,githubactions,arduino&perline=12)](https://github.com/thuongtruong109/icoziv)
+[![My Skills](https://i.icoziv.workers.dev/icons?i=reactnative,expo,typescript,go,postgresql,redis,docker,kubernetes,githubactions&perline=12)](https://github.com/thuongtruong109/icoziv)
