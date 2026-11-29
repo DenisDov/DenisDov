@@ -19,6 +19,6 @@ backend services, and stabilize systems others have built.
 
 ## Stack
 
-`React Native` · `Expo` · `TypeScript` · `Go` · `PostgreSQL` · `Redis` · `Docker` · `Kubernetes`
+`React Native` · `Expo` · `TypeScript` · `Go` · `PostgreSQL` · `Redis` · `Docker` · `Kubernetes`, `RabbitMQ`
 
-[![My Skills](https://i.icoziv.workers.dev/icons?i=reactnative,expo,typescript,go,postgresql,redis,docker,kubernetes,githubactions&perline=12)](https://github.com/thuongtruong109/icoziv)
+[![My Skills](https://i.icoziv.workers.dev/icons?i=reactnative,expo,typescript,go,postgresql,redis,docker,kubernetes,rabbitmq,githubactions&perline=12)](https://github.com/thuongtruong109/icoziv)
