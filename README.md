@@ -1,23 +1,25 @@
 # Denys Dovzhenko
 
-**Full-Stack Engineer - `React/Native` · `TypeScript` · `Go`**
+**Tech stack:**
+* Proficient with TypeScript, Zustand, Expo, and the bare workflow for React Native.
+* Skilled with animations using Reanimated; experience building various interactive UIs.
+* Solid understanding of REST API design and client-server interaction (including developing my own microservices).
+* Experience working in full-stack roles, developing backend services with Go.
+* Integrated OpenAI API into mobile apps.
+* Confidently use Git with platforms like GitLab and Bitbucket for CI/CD processes.
+* Independently published apps to the App Store and Google Play.
+* Experience with testing using Jest and react-native-testing-library, because testing is crucial for scalable, maintainable code.
+* Experience working with native modules on iOS.
+* Used expo-sqlite to implement offline content download features in a mobile app.
+* Optimized RAM usage by fixing memory leaks in both React Native and native layers.
+* Integrated analytics, push notifications, and payment services into mobile apps (AppsFlyer, RevenueCat, OneSignal).
 
-10+ years building and shipping production web/mobile apps end-to-end - from idea
-to release. I design scalable web/mobile architectures, integrate
-backend services, and stabilize systems others have built.
-
-## What I do
-
-- Design app architecture and contribute to product decisions.
-- Write native modules and debug platform-specific iOS/Android issues
-- Optimize startup time and runtime performance
-- Ship and maintain releases on the App Store and Google Play
-- Build `Go` backend services with `PostgreSQL` and `Docker`
-- Mentor engineers and improve developer experience across teams
-
-**Open to: Full-Stack, Go backend, or React/Native roles** — remote.
-
-## Stack
+**Soft skills:**
+* Confident in written and spoken English (project experience at a US-Norwegian startup). Maintained communication with both the client and the engineering team.
+* Experience leading a team and organizing the development process.
+* Made architectural decisions and implemented new features.
+* Quickly adapt to new requirements and realities.
+* Results-oriented and responsible in meeting requirements.
 
 `React Native` · `Expo` · `TypeScript` · `Go` · `PostgreSQL` · `Redis` · `Docker` · `Kubernetes`, `RabbitMQ`, `AWS`, `GCP`, `Prometheus`, `Grafana`
 
