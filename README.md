@@ -21,6 +21,6 @@
 * Quickly adapt to new requirements and realities.
 * Results-oriented and responsible in meeting requirements.
 
-`React Native` · `Expo` · `TypeScript` · `Go` · `PostgreSQL` · `Redis` · `Docker` · `Kubernetes`, `RabbitMQ`, `AWS`, `GCP`, `Prometheus`, `Grafana`
+`React Native` · `Expo` · `TypeScript` · `Go` · `PostgreSQL` · `Redis` · `Docker` · `Kubernetes`, `RabbitMQ`, `AWS`, `GCP`, `Prometheus`, `Grafana`, `CI/CD`
 
 [![My Skills](https://i.icoziv.workers.dev/icons?i=reactnative,expo,typescript,go,postgresql,redis,docker,kubernetes,rabbitmq,aws,gcp,githubactions,prometheus,grafana&perline=12)](https://github.com/thuongtruong109/icoziv)
