@@ -12,6 +12,6 @@ A software engineer with 10+ years of professional experience building and shipp
 
 **Stack**
 
-`React Native` · `Expo` · `TypeScript` · `Go` · `PostgreSQL` · `Redis` · `Docker` · `Kubernetes`, `RabbitMQ`, `AWS`, `GCP`, `Prometheus`, `Grafana`, `CI/CD`
+`React Native` · `Expo` · `TypeScript` · `Go` · `PostgreSQL` · `Redis` · `Docker` · `Kubernetes`, `RabbitMQ`, `AWS`, `GCP`, `Prometheus`, `Grafana`, `CI/CD`, `Claude`
 
-[![My Skills](https://i.icoziv.workers.dev/icons?i=reactnative,expo,typescript,go,postgresql,redis,docker,kubernetes,rabbitmq,aws,gcp,githubactions,prometheus,grafana)](https://github.com/thuongtruong109/icoziv)
+[![My Skills](https://i.icoziv.workers.dev/icons?i=reactnative,expo,typescript,go,postgresql,redis,docker,kubernetes,rabbitmq,aws,gcp,githubactions,prometheus,grafana,claudeai)](https://github.com/thuongtruong109/icoziv)
