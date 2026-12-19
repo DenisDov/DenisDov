@@ -1,16 +1,16 @@
-### Hi, I'm Denys
+### Hi there 👋
 
-A software engineer with 10+ years of professional experience building and shipping software, primarily with React, React Native, Expo, Node.js and TypeScript. I also build backend services with Go and work with cloud infrastructure and DevOps. Currently deepening my expertise in Go and distributed systems.
+I'm Denys, a software engineer with 10+ years of professional experience building and shipping software, primarily with React, React Native, Expo, Node.js and TypeScript. I also build backend services with Go and work with cloud infrastructure and DevOps. Currently deepening my expertise in Go and distributed systems.
 
-**Reading**
+**📚 Reading**
 - Learning Go — Jon Bodner
 - Let's Go Further — Alex Edwards
 - Designing Data-Intensive Applications — Martin Kleppmann
 
-**Courses**
+**🎓 Courses**
 - Boot.dev — Backend and DevOps learning path
 
-**Stack**
+**🛠️ Tech Stack**
 
 `React Native` · `Expo` · `TypeScript` · `Go` · `PostgreSQL` · `Redis` · `Docker` · `Kubernetes`, `RabbitMQ`, `AWS`, `GCP`, `Prometheus`, `Grafana`, `CI/CD`, `Claude`
 
