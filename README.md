@@ -12,4 +12,4 @@ I'm Denys, a software engineer with 10+ years of professional experience buildin
 
 `React Native` · `Expo` · `TypeScript` · `Go` · `PostgreSQL` · `Redis` · `Docker` · `Kubernetes`, `RabbitMQ`, `AWS`, `GCP`, `Prometheus`, `Grafana`, `CI/CD`
 
-[![My Skills](https://i.icoziv.workers.dev/icons?i=reactnative,expo,typescript,go,postgresql,redis,docker,kubernetes,rabbitmq,aws,gcp,githubactions,prometheus,grafana&perline=12)](https://github.com/thuongtruong109/icoziv)
+[![My Skills](https://i.icoziv.workers.dev/icons?i=reactnative,expo,typescript,go,postgresql,redis,docker,kubernetes,rabbitmq,aws,gcp,githubactions,prometheus,grafana)](https://github.com/thuongtruong109/icoziv)
