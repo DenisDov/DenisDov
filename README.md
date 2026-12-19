@@ -8,6 +8,8 @@ I'm Denys, a software engineer with 10+ years of professional experience buildin
 **Courses**
 - Boot.dev — Backend and DevOps learning path
 
+**Stack**
+
 `React Native` · `Expo` · `TypeScript` · `Go` · `PostgreSQL` · `Redis` · `Docker` · `Kubernetes`, `RabbitMQ`, `AWS`, `GCP`, `Prometheus`, `Grafana`, `CI/CD`
 
 [![My Skills](https://i.icoziv.workers.dev/icons?i=reactnative,expo,typescript,go,postgresql,redis,docker,kubernetes,rabbitmq,aws,gcp,githubactions,prometheus,grafana&perline=12)](https://github.com/thuongtruong109/icoziv)
