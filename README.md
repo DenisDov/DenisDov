@@ -15,3 +15,7 @@ I'm Denys, a software engineer with 10+ years of professional experience buildin
 `React`, `React Native`, `Expo`, `TypeScript`, `Go`, `PostgreSQL`, `Redis`, `Docker`, `Kubernetes`, `RabbitMQ`, `AWS`, `GCP`, `Prometheus`, `Grafana`, `CI/CD`, `Claude`
 
 [![My Skills](https://i.icoziv.workers.dev/icons?i=reactnative,expo,typescript,go,postgresql,redis,docker,kubernetes,rabbitmq,aws,gcp,githubactions,prometheus,grafana,claudeai)](https://github.com/thuongtruong109/icoziv)
+
+<p align="left">
+  <img src="https://api.boot.dev/v1/users/public/81313040-16cf-4c4b-b96a-764af52c16a6/thumbnail" alt="Boot.dev profile card" />
+</p>
